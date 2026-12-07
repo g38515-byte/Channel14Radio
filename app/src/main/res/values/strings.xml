@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ערוץ 14 – האזנה</string>
+    <string name="channel_name">ערוץ 14</string>
+    <string name="subtitle">האזנה לשידור החי</string>
+    <string name="live">שידור חי</string>
+    <string name="play">האזן</string>
+    <string name="stop">עצור</string>
+    <string name="status_stopped">לחצו כדי להאזין</string>
+    <string name="status_connecting">מתחבר…</string>
+    <string name="status_playing">משדר כעת</string>
+    <string name="status_error">אין חיבור לשידור. בדקו את האינטרנט ונסו שוב.</string>
+    <string name="settings">הגדרות</string>
+    <string name="url_title">כתובת השידור</string>
+    <string name="url_message">אם השידור מפסיק לעבוד, אפשר להדביק כאן כתובת m3u8 חדשה.</string>
+    <string name="save">שמור</string>
+    <string name="reset">ברירת מחדל</string>
+    <string name="cancel">ביטול</string>
+</resources>
